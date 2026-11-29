@@ -17,6 +17,7 @@ Soy desarrollador **Full Stack** con 3 años de experiencia. Construyo sistemas 
 **Lo que he construido:**
 
 - **Una plataforma de atención al cliente con IA** con Spring Boot, React y Claude: cada empresa sube su base de conocimiento y el asistente responde por widget web, WhatsApp, correo, Messenger e Instagram citando sus fuentes, o dice "no sé" sin llamar al modelo cuando no las tiene. Pasa la conversación a una persona en vivo, ejecuta acciones en los sistemas del negocio con confirmación del cliente y cobra por consumo con Stripe. Es multi-tenant con Row-Level Security en PostgreSQL, búsqueda híbrida con pgvector y más de 700 pruebas.
+- **Un optimizador de rutas de reparto** con Spring Boot, Timefold y React para distribuidoras que surten a la tiendita: arma las rutas de cada camión respetando capacidad, horarios de las tiendas y jornada de los choferes, el chofer las ejecuta en una app que funciona sin señal y la tienda sigue su pedido en vivo. Re-optimiza a media jornada, pronostica la demanda y es multiempresa con Row-Level Security y PostGIS, medido contra los benchmarks de Solomon y Gehring & Homberger y con pruebas de carga en k6.
 - **Un punto de venta** con Spring Boot y React donde el stock nunca queda negativo, aunque dos cajeros vendan la última unidad a la vez, y un doble clic nunca cobra dos veces. Tiene 49 clases de prueba contra PostgreSQL real y se despliega solo cuando el CI pasa.
 - **Una billetera digital** con Spring Boot y React donde cada centavo pasa por un libro mayor de partida doble: depósitos con Stripe, retiros por SPEI, transferencias que un reintento nunca duplica, doble factor y un chat de soporte con bot que escala a una persona. Es un monolito modular cuyos límites verifican Spring Modulith y ArchUnit, con métricas y trazas en Prometheus y Grafana.
 -  **Un Kanban en tiempo real** con ASP.NET Core, SignalR y Clean Architecture: chat con notas de voz, notificaciones y un outbox transaccional que entrega cada evento una sola vez, aunque corran varias instancias.
@@ -49,6 +50,28 @@ Cada tarjeta muestra cómo está construido el proyecto por dentro.
 | Base de conocimiento | Preguntas sin respuesta |
 | ![Conversaciones resueltas, traspasos y satisfacción por día](https://raw.githubusercontent.com/IrvinSegura/PlataformaAtencionClientes/main/docs/images/outcomes.png) | ![Panel en modo oscuro](https://raw.githubusercontent.com/IrvinSegura/PlataformaAtencionClientes/main/docs/images/dark-mode.png) |
 | Resultados | Modo oscuro |
+
+</details>
+
+<a href="https://github.com/IrvinSegura/OptimizadorRutasReparto">
+  <img src="assets/project-routes.svg" width="100%" alt="Optimizador de Rutas de Reparto: tres apps web en React 19 y TypeScript (panel del despachador, app del chofer que funciona sin señal y página de seguimiento de la tienda), API REST en Java 25 con Spring Boot 4 como monolito modular con Timefold Solver, base de datos PostgreSQL con PostGIS, todo en Docker; rutas con capacidad y horarios, seguimiento en vivo, Row-Level Security, benchmarks y pruebas de carga con k6" />
+</a>
+<p align="center"><a href="https://github.com/IrvinSegura/OptimizadorRutasReparto"><b>Ver repositorio · Spring Boot + Timefold + React</b></a></p>
+
+<details>
+<summary><b>Ver capturas del optimizador (8)</b></summary>
+<br>
+
+| | |
+| --- | --- |
+| ![Plan del día optimizado: 80 pedidos en 5 camiones sobre el mapa](https://raw.githubusercontent.com/IrvinSegura/OptimizadorRutasReparto/main/docs/images/plan-map.png) | ![Horario de cada camión con sus paradas](https://raw.githubusercontent.com/IrvinSegura/OptimizadorRutasReparto/main/docs/images/plan-schedule.png) |
+| Plan optimizado con Timefold | Horario de las rutas |
+| ![Inicio: rutas de hoy, paradas cerradas y efectivo cobrado](https://raw.githubusercontent.com/IrvinSegura/OptimizadorRutasReparto/main/docs/images/dashboard.png) | ![Monitoreo en vivo con cada camión en el mapa](https://raw.githubusercontent.com/IrvinSegura/OptimizadorRutasReparto/main/docs/images/live-monitoring.png) |
+| Inicio del despachador | Monitoreo en vivo |
+| <img src="https://raw.githubusercontent.com/IrvinSegura/OptimizadorRutasReparto/main/docs/images/driver-ready.png" alt="App del chofer lista para salir" width="260"> | <img src="https://raw.githubusercontent.com/IrvinSegura/OptimizadorRutasReparto/main/docs/images/driver-progress.png" alt="App del chofer a media jornada con la siguiente parada" width="260"> |
+| App del chofer: lista para salir | App del chofer: en ruta |
+| <img src="https://raw.githubusercontent.com/IrvinSegura/OptimizadorRutasReparto/main/docs/images/driver-map.png" alt="Mapa de la ruta guardado para verse sin señal" width="260"> | <img src="https://raw.githubusercontent.com/IrvinSegura/OptimizadorRutasReparto/main/docs/images/store-tracking.png" alt="Página de la tienda con la hora estimada y el camión en el mapa" width="260"> |
+| Mapa sin señal | La tienda ve llegar su pedido |
 
 </details>
 
@@ -148,28 +171,6 @@ Cada tarjeta muestra cómo está construido el proyecto por dentro.
 
 </details>
 
-<a href="https://github.com/IrvinSegura/Registros-de-Creditos">
-  <img src="assets/project-credits.svg" width="100%" alt="Gestión de Créditos: cliente web en JavaScript, Bootstrap y Chart.js, API REST en Python con Flask y OpenAPI, base de datos SQLite con SQLAlchemy y Alembic, servida con Waitress y con respaldos automáticos; tabla de amortización, edición segura con ETag, bloqueo por intentos, cobertura de pruebas de al menos 90 % y pruebas con pytest y Playwright" />
-</a>
-<p align="center"><a href="https://github.com/IrvinSegura/Registros-de-Creditos"><b>Ver repositorio · Python + Flask</b></a></p>
-
-<details>
-<summary><b>Ver capturas de créditos (8)</b></summary>
-<br>
-
-| | |
-| --- | --- |
-| ![Panel de la cartera](https://raw.githubusercontent.com/IrvinSegura/Registros-de-Creditos/main/docs/screenshots/dashboard.png) | ![Detalle de un crédito atrasado](https://raw.githubusercontent.com/IrvinSegura/Registros-de-Creditos/main/docs/screenshots/credit-detail.png) |
-| Panel de la cartera | Detalle de un crédito atrasado |
-| ![Listado de créditos](https://raw.githubusercontent.com/IrvinSegura/Registros-de-Creditos/main/docs/screenshots/credits.png) | ![Pestaña de pagos de un crédito](https://raw.githubusercontent.com/IrvinSegura/Registros-de-Creditos/main/docs/screenshots/payments.png) |
-| Créditos | Pagos de un crédito |
-| ![Administración de usuarios](https://raw.githubusercontent.com/IrvinSegura/Registros-de-Creditos/main/docs/screenshots/users.png) | <img src="https://raw.githubusercontent.com/IrvinSegura/Registros-de-Creditos/main/docs/screenshots/mobile.png" alt="Listado en el teléfono" width="260"> |
-| Usuarios | Móvil (tema oscuro) |
-| ![Estado de cuenta en PDF con la tabla de amortización y los pagos registrados](https://raw.githubusercontent.com/IrvinSegura/Registros-de-Creditos/main/docs/screenshots/report-statement-pdf.png) | ![Cartera exportada a Excel con totales y filtros](https://raw.githubusercontent.com/IrvinSegura/Registros-de-Creditos/main/docs/screenshots/report-portfolio-xlsx.png) |
-| Estado de cuenta en PDF | Cartera en Excel |
-
-</details>
-
 ## Otros proyectos
 
 Más proyectos: cada repositorio tiene su código, capturas y cómo ejecutarlo.
@@ -177,10 +178,11 @@ Más proyectos: cada repositorio tiene su código, capturas y cómo ejecutarlo.
 <!-- Para agregar un proyecto: súmalo a PROJECTS en scripts/build_other_projects.py, ejecútalo y pega aquí la línea que imprime. -->
 <img src="assets/other-projects-header.svg" width="100%" alt="Otros proyectos" />
 <a href="https://github.com/IrvinSegura/Nexus"><img src="assets/other-nexus.svg" width="100%" alt="Nexus: App Android. Red social con feed offline, historias con música, círculos privados con código de invitación y mensajes directos entre miembros. Multi-módulo con Clean Architecture y MVI." /></a>
+<a href="https://github.com/IrvinSegura/Registros-de-Creditos"><img src="assets/other-credits.svg" width="100%" alt="Gestión de Créditos: App web. Créditos con tabla de amortización, control de atrasos y reportes en Excel y PDF. Seguridad lista para producción y más del 90 % de cobertura de pruebas." /></a>
 
 ## Stack
 
-<img src="assets/stack.svg" width="100%" alt="Frontend: React, TypeScript, Vite, Next.js, Tailwind CSS, shadcn/ui, TanStack Query, React Hook Form, Zod, Recharts, Chart.js, Livewire, Alpine.js, Bootstrap. Backend: Java 21 / 25, Spring Boot, Spring Security, Spring Modulith, Claude API, C#, ASP.NET Core, SignalR, PHP, Laravel, Python, Flask. Móvil: Kotlin, Jetpack Compose, Android, Hilt, Room, Paging 3, Media3, Firebase, Supabase. Datos: PostgreSQL, MySQL, SQLite, Redis, JPA / Hibernate, EF Core, SQLAlchemy, Flyway, Alembic, pgvector. Calidad: Testcontainers, JUnit, ArchUnit, xUnit, NetArchTest, PHPUnit, Vitest, pytest, Playwright, GitHub Actions, k6. Infraestructura y seguridad: Docker, Git, JWT, OAuth 2.0, APIs REST, OpenAPI, Render, Stripe, Caddy. Observabilidad: Prometheus, Grafana, OpenTelemetry, Sentry, Serilog" />
+<img src="assets/stack.svg" width="100%" alt="Frontend: React, TypeScript, Vite, Next.js, Tailwind CSS, shadcn/ui, TanStack Query, React Hook Form, Zod, Recharts, Chart.js, Livewire, Alpine.js, Bootstrap, MapLibre. Backend: Java 21 / 25, Spring Boot, Spring Security, Spring Modulith, Claude API, C#, ASP.NET Core, SignalR, PHP, Laravel, Python, Flask, Timefold. Móvil: Kotlin, Jetpack Compose, Android, Hilt, Room, Paging 3, Media3, Firebase, Supabase. Datos: PostgreSQL, MySQL, SQLite, Redis, JPA / Hibernate, EF Core, SQLAlchemy, Flyway, Alembic, pgvector, PostGIS. Calidad: Testcontainers, JUnit, ArchUnit, xUnit, NetArchTest, PHPUnit, Vitest, pytest, Playwright, GitHub Actions, k6. Infraestructura y seguridad: Docker, Git, JWT, OAuth 2.0, APIs REST, OpenAPI, Render, Stripe, Caddy. Observabilidad: Prometheus, Grafana, OpenTelemetry, Sentry, Serilog" />
 
 ## Contacto
 

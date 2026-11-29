@@ -18,6 +18,16 @@ PROJECTS = [
                        "Multi-módulo con Clean Architecture y MVI.",
         "stack": ["Kotlin", "Jetpack Compose", "Hilt", "Room", "Firebase", "Supabase"],
     },
+    {
+        "file": "other-credits.svg",
+        "repo": "https://github.com/IrvinSegura/Registros-de-Creditos",
+        "name": "Gestión de Créditos",
+        "kind": "App web",
+        "description": "Créditos con tabla de amortización, control de atrasos y reportes "
+                       "en Excel y PDF. Seguridad lista para producción y más del 90 % "
+                       "de cobertura de pruebas.",
+        "stack": ["Python", "Flask", "SQLAlchemy", "SQLite", "pytest", "Playwright"],
+    },
 ]
 
 ACCENTS = ["#34D399", "#38BDF8", "#A78BFA", "#FBBF24", "#60A5FA"]
