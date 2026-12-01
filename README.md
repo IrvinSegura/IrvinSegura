@@ -180,7 +180,7 @@ Más proyectos: cada repositorio tiene su código, capturas y cómo ejecutarlo.
 <img src="assets/other-projects-header.svg" width="100%" alt="Otros proyectos" />
 <a href="https://github.com/IrvinSegura/Nexus"><img src="assets/other-nexus.svg" width="100%" alt="Nexus: App Android. Red social con feed offline, historias con música, círculos privados con código de invitación y mensajes directos entre miembros. Multi-módulo con Clean Architecture y MVI." /></a>
 <a href="https://github.com/IrvinSegura/Registros-de-Creditos"><img src="assets/other-credits.svg" width="100%" alt="Gestión de Créditos: App web. Créditos con tabla de amortización, control de atrasos y reportes en Excel y PDF. Seguridad lista para producción y más del 90 % de cobertura de pruebas." /></a>
-<a href="https://github.com/IrvinSegura/MigrationGuard"><img src="assets/other-migrationguard.svg" width="100%" alt="MigrationGuard: CLI de Python. Detecta antes del deploy las migraciones de PostgreSQL que bloquean o reescriben tablas: 17 reglas sobre SQL, Alembic y Flyway, GitHub Action y un modo que mide los segundos bloqueados bajo carga." /></a>
+<a href="https://github.com/IrvinSegura/MigrationGuard"><img src="assets/other-migrationguard.svg" width="100%" alt="MigrationGuard: CLI de Python. Detecta antes del deploy las migraciones de PostgreSQL que bloquean o reescriben tablas: 17 reglas para SQL, Alembic y Flyway, GitHub Action y medición del bloqueo bajo carga." /></a>
 
 ## Stack
 

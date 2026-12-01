@@ -34,9 +34,9 @@ PROJECTS = [
         "name": "MigrationGuard",
         "kind": "CLI de Python",
         "description": "Detecta antes del deploy las migraciones de PostgreSQL que bloquean "
-                       "o reescriben tablas: 17 reglas sobre SQL, Alembic y Flyway, GitHub "
-                       "Action y un modo que mide los segundos bloqueados bajo carga.",
-        "stack": ["Python", "PostgreSQL", "pglast", "Typer", "Pydantic", "psycopg", "Testcontainers", "Docker"],
+                       "o reescriben tablas: 17 reglas para SQL, Alembic y Flyway, GitHub "
+                       "Action y medición del bloqueo bajo carga.",
+        "stack": ["Python", "PostgreSQL", "pglast", "Typer", "psycopg", "Docker"],
     },
 ]
 
