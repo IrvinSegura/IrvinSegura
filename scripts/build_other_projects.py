@@ -28,6 +28,16 @@ PROJECTS = [
                        "de cobertura de pruebas.",
         "stack": ["Python", "Flask", "SQLAlchemy", "SQLite", "pytest", "Playwright"],
     },
+    {
+        "file": "other-migrationguard.svg",
+        "repo": "https://github.com/IrvinSegura/MigrationGuard",
+        "name": "MigrationGuard",
+        "kind": "CLI de Python",
+        "description": "Detecta antes del deploy las migraciones de PostgreSQL que bloquean "
+                       "o reescriben tablas: 17 reglas sobre SQL, Alembic y Flyway, GitHub "
+                       "Action y un modo que mide los segundos bloqueados bajo carga.",
+        "stack": ["Python", "PostgreSQL", "pglast", "Typer", "Pydantic", "psycopg", "Testcontainers", "Docker"],
+    },
 ]
 
 ACCENTS = ["#34D399", "#38BDF8", "#A78BFA", "#FBBF24", "#60A5FA"]
