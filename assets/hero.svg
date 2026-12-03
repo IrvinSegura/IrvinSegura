@@ -36,7 +36,7 @@
 <rect x="630" y="131" width="322" height="58" rx="10" fill="#111D30" stroke="#26364F"/>
 <rect x="630" y="143" width="3" height="34" rx="1.5" fill="#60A5FA"/>
 <text x="648" y="152" class="mono" font-size="11" font-weight="600" fill="#60A5FA" text-anchor="start" letter-spacing="1.2">API</text>
-<text x="648" y="174" class="sans" font-size="15" font-weight="600" fill="#E6EDF3" text-anchor="start">Spring · .NET · Laravel · Flask</text>
+<text x="648" y="174" class="sans" font-size="15" font-weight="600" fill="#E6EDF3" text-anchor="start">Spring · .NET · Laravel · Flask · FastAPI</text>
 <rect x="630" y="226" width="322" height="58" rx="10" fill="#111D30" stroke="#26364F"/>
 <rect x="630" y="238" width="3" height="34" rx="1.5" fill="#A78BFA"/>
 <text x="648" y="247" class="mono" font-size="11" font-weight="600" fill="#A78BFA" text-anchor="start" letter-spacing="1.2">DATOS</text>

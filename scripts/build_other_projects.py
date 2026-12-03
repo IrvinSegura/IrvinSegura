@@ -38,6 +38,16 @@ PROJECTS = [
                        "Action y medición del bloqueo bajo carga.",
         "stack": ["Python", "PostgreSQL", "pglast", "Typer", "psycopg", "Docker"],
     },
+    {
+        "file": "other-price-monitor.svg",
+        "repo": "https://github.com/IrvinSegura/PriceMonitor",
+        "name": "Price Monitor",
+        "kind": "App web y bot",
+        "description": "Sigue precios de cualquier tienda en línea y avisa por Telegram solo "
+                       "cuando un descuento es real: compara cada precio con su precio "
+                       "habitual de 60 días y detecta los descuentos falsos.",
+        "stack": ["Python", "FastAPI", "Playwright", "SQLAlchemy", "PostgreSQL", "Docker"],
+    },
 ]
 
 ACCENTS = ["#34D399", "#38BDF8", "#A78BFA", "#FBBF24", "#60A5FA"]
