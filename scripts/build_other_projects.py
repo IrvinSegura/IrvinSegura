@@ -48,6 +48,16 @@ PROJECTS = [
                        "habitual de 60 días y detecta los descuentos falsos.",
         "stack": ["Python", "FastAPI", "Playwright", "SQLAlchemy", "PostgreSQL", "Docker"],
     },
+    {
+        "file": "other-walstream.svg",
+        "repo": "https://github.com/IrvinSegura/WalStream",
+        "name": "WalStream",
+        "kind": "CDC en Java",
+        "description": "Lee el WAL de PostgreSQL por replicación lógica y entrega cada cambio "
+                       "a Kafka, Redis Streams, webhooks o archivos sin perder ninguno, "
+                       "aunque el proceso muera: 70 000 eventos/s.",
+        "stack": ["Java 25", "PostgreSQL", "Netty", "Kafka", "Redis", "Prometheus"],
+    },
 ]
 
 ACCENTS = ["#34D399", "#38BDF8", "#A78BFA", "#FBBF24", "#60A5FA"]
