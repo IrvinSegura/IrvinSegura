@@ -32,7 +32,7 @@
 <rect x="600" y="36" width="352" height="58" rx="10" fill="#111D30" stroke="#26364F"/>
 <rect x="600" y="48" width="3" height="34" rx="1.5" fill="#38BDF8"/>
 <text x="618" y="57" class="mono" font-size="11" font-weight="600" fill="#38BDF8" text-anchor="start" letter-spacing="1.2">CLIENTE · WEB Y MÓVIL</text>
-<text x="618" y="79" class="sans" font-size="15" font-weight="600" fill="#E6EDF3" text-anchor="start">React · TypeScript · Kotlin</text>
+<text x="618" y="79" class="sans" font-size="15" font-weight="600" fill="#E6EDF3" text-anchor="start">React · React Native · TypeScript · Kotlin</text>
 <rect x="600" y="131" width="352" height="58" rx="10" fill="#111D30" stroke="#26364F"/>
 <rect x="600" y="143" width="3" height="34" rx="1.5" fill="#60A5FA"/>
 <text x="618" y="152" class="mono" font-size="11" font-weight="600" fill="#60A5FA" text-anchor="start" letter-spacing="1.2">API</text>

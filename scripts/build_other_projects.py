@@ -58,6 +58,16 @@ PROJECTS = [
                        "aunque el proceso muera: 70 000 eventos/s.",
         "stack": ["Java 25", "PostgreSQL", "Netty", "Kafka", "Redis", "Prometheus"],
     },
+    {
+        "file": "other-smart-pantry.svg",
+        "repo": "https://github.com/IrvinSegura/SmartPranty",
+        "name": "Smart Pantry",
+        "kind": "App móvil y web",
+        "description": "Despensa compartida del hogar: captura la compra por ticket, voz o "
+                       "código de barras, avisa qué está por caducar y propone recetas "
+                       "que lo usan primero. Funciona sin conexión.",
+        "stack": ["Expo", "React Native", "FastAPI", "PostgreSQL", "Claude API", "Docker"],
+    },
 ]
 
 ACCENTS = ["#34D399", "#38BDF8", "#A78BFA", "#FBBF24", "#60A5FA"]
