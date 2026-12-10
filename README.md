@@ -16,28 +16,12 @@ Soy desarrollador **Full Stack** con 3 años de experiencia. Construyo sistemas 
 
 Construyo cada proyecto como software listo para producción: pruebas automatizadas contra bases de datos reales, seguridad desde el diseño y los casos difíciles resueltos de verdad, como la concurrencia, los reintentos, las caídas de red y el trabajo sin conexión.
 
-**Lo que he construido:**
+**En qué me especializo:**
 
-*Plataformas web*
-
-- **[Plataforma de atención al cliente con IA](https://github.com/IrvinSegura/PlataformaAtencionClientes)** (Spring Boot, React y Claude): responde por web, WhatsApp, correo, Messenger e Instagram citando sus fuentes, dice "no sé" en lugar de inventar y pasa la conversación a una persona en vivo. Multi-tenant con Row-Level Security, búsqueda híbrida con pgvector, cobro por consumo con Stripe y más de 700 pruebas.
-- **[Optimizador de rutas de reparto](https://github.com/IrvinSegura/OptimizadorRutasReparto)** (Spring Boot, Timefold y React): arma la ruta de cada camión respetando capacidad, horarios y jornadas, con una app del chofer que funciona sin señal y seguimiento en vivo para la tienda. Medido contra los benchmarks de Solomon y Gehring & Homberger y con pruebas de carga en k6.
-- **[Punto de venta](https://github.com/IrvinSegura/Sistema-de-Inventario-y-Facturacion_Back)** (Spring Boot y React): el stock nunca queda negativo aunque dos cajeros vendan la última unidad a la vez, y un doble clic nunca cobra dos veces. 49 clases de prueba contra PostgreSQL real y despliegue solo cuando el CI pasa.
-- **[Billetera digital](https://github.com/IrvinSegura/BilleteraDigital-)** (Spring Boot y React): libro mayor de partida doble, depósitos con Stripe, retiros por SPEI, transferencias que un reintento nunca duplica y doble factor. Monolito modular cuyos límites verifican Spring Modulith y ArchUnit, con métricas y trazas en Prometheus y Grafana.
-- **[TaskBoard](https://github.com/IrvinSegura/TaskBoard)** (ASP.NET Core, SignalR y React): Kanban en tiempo real con chat y notas de voz, y un outbox transaccional que entrega cada evento una sola vez aunque corran varias instancias.
-- **[Gestión de créditos](https://github.com/IrvinSegura/Registros-de-Creditos)** (Python y Flask): amortización, atrasos y reportes en Excel y PDF, con CSRF, CSP, bloqueo por intentos, más del 90 % de cobertura y pruebas en el navegador con Playwright.
-- **[IRSO-BLOG](https://github.com/IrvinSegura/IRSO-BLOG)** (Laravel): permisos por rol validados en el servidor e inicio de sesión con Google, Microsoft o Facebook.
-
-*Apps móviles*
-
-- **[Smart Pantry](https://github.com/IrvinSegura/SmartPranty)** (Expo, React Native, FastAPI y Claude): despensa compartida del hogar que captura la compra por ticket, voz o código de barras, avisa qué está por caducar y propone recetas y un menú semanal que lo usan primero. Funciona sin conexión en Android, iOS y web.
-- **[Nexus](https://github.com/IrvinSegura/Nexus)** (Kotlin y Jetpack Compose): red social para Android con feed sin conexión, historias con música y círculos privados cuyo acceso valida el servidor. Multi-módulo con Clean Architecture, MVI y Room como única fuente de verdad.
-
-*Herramientas e infraestructura*
-
-- **[WalStream](https://github.com/IrvinSegura/WalStream)** (Java 25 y Netty): captura de cambios para PostgreSQL que decodifica el WAL a mano y entrega cada cambio exactamente una vez a Kafka, Redis Streams o webhooks, a unos 70 000 eventos por segundo. Matar el proceso nunca pierde un cambio: lo prueban reinicios con `kill -9` y caos de red con Toxiproxy.
-- **[MigrationGuard](https://github.com/IrvinSegura/MigrationGuard)** (Python): detecta antes del deploy las migraciones de PostgreSQL que bloquean o reescriben tablas, con 17 reglas, una GitHub Action y la medición del bloqueo bajo carga. Más de 400 pruebas contra PostgreSQL 13 a 18.
-- **[Price Monitor](https://github.com/IrvinSegura/PriceMonitor)** (Python, FastAPI y Playwright): avisa por Telegram solo cuando un descuento es real, comparando cada precio con su precio habitual de 60 días. Panel multiusuario, reportes en PDF y Excel y más de 550 pruebas.
+- **IA aplicada a productos reales:** asistentes que responden citando sus fuentes y captura de datos con Claude, con el costo bajo control.
+- **Sistemas donde un error cuesta dinero:** pagos, inventario y billeteras que resisten la concurrencia y nunca cobran dos veces.
+- **Tiempo real y sin conexión:** tableros en vivo y apps que siguen funcionando sin señal y se sincronizan al volver.
+- **Datos e infraestructura:** captura de cambios de PostgreSQL, análisis de migraciones antes del deploy y optimización de rutas.
 
 Trabajo con **Java + Spring Boot**, **C# + ASP.NET Core**, **PHP + Laravel** y **Python + Flask y FastAPI** en el backend, con **React + TypeScript** en el frontend y con **Kotlin + Jetpack Compose** y **React Native + Expo** en móvil.
 
